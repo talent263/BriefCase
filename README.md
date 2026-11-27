@@ -1,6 +1,6 @@
 # Briefcase
 
-Briefcase is a legal practice workspace for Moyo & Partners, Harare. It is built with Next.js App Router, strict TypeScript, Tailwind CSS, Firebase Authentication, Firestore, and Firebase Storage.
+Briefcase is a legal practice workspace for Law Practitioners in Harare. It is built with Next.js App Router, strict TypeScript, Tailwind CSS, Firebase Authentication, Firestore, and Firebase Storage.
 
 ## Local setup
 
